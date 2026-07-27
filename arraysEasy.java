@@ -262,7 +262,7 @@ class arraysEasy {
         // System.out.println(ans2);
         // System.out.println(ans3);
 
-        int ans = f.findMissingOPS2(arr);
+        int ans = f.findMissingOPS(arr);
         System.out.println(ans);
 
     }
