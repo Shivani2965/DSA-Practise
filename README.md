@@ -4,8 +4,8 @@ Tracking my progress through Striver's A2Z DSA Sheet.
 
 ## Progress
 
-- [ ] Learn the Basics
-- [ ] Arrays
+- [x] Learn the Basics
+- [x] Arrays
 - [ ] Binary Search
 - [ ] Strings
 - [ ] Linked List
