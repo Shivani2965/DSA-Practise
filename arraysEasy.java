@@ -196,16 +196,46 @@ class arraysEasy {
         return xor1 ^ xor2;
     }
 
-    public int findMissingOPS2(int[] arr){
-        int n= arr.length +1;
-        int s2=0;
-        int sum = (n*(n+1))/2;
-        for(int i=0;i<n-1; i++){
-            s2+= arr[i];
+    public int findMissingOPS2(int[] arr) {
+        int n = arr.length + 1;
+        int s2 = 0;
+        int sum = (n * (n + 1)) / 2;
+        for (int i = 0; i < n - 1; i++) {
+            s2 += arr[i];
+        }
+
+        return sum - s2;
     }
+
+    public int longestSubArraySum(int[] nums, int k) {
+        int n = nums.length;
+        int maxLength = 0;
+
+        // starting index
+        for (int startIndex = 0; startIndex < n; startIndex++) {
+            // ending index
+            for (int endIndex = startIndex; endIndex < n; endIndex++) {
+
+                /* add all the elements of
+                   subarray = nums[startIndex...endIndex] */
+                int currentSum = 0;
+                for (int i = startIndex; i <= endIndex; i++) {
+                    currentSum += nums[i];
+                }
+
+                if (currentSum == k) {
+                    maxLength = Math.max(maxLength, endIndex - startIndex + 1);
+                }
+            }
+        }
+        return maxLength;
+       
+    }
+
+
+    public void twoSum(int[] arr){
         
-        return sum -s2;
-    }
+    } 
 
     public static void main(String args[]) {
         // int[] nums = { 1, 0, 2, 3, 0, 0, 4, 5, 0, 6, 6, 6 };
@@ -254,7 +284,7 @@ class arraysEasy {
         // int k= f.maxConsecOnes(nums);
         // System.out.print(k);
 
-        int[] arr = { 4, 1, 5, 2 };
+        // int[] arr = { 4, 1, 5, 2 };
         // int ans1 = f.getSingleElemBF(arr);
         // int ans2 = f.getSingleElemBTS(arr);
         // int ans3= f.getSingleElemOPS(arr);
@@ -262,8 +292,15 @@ class arraysEasy {
         // System.out.println(ans2);
         // System.out.println(ans3);
 
-        int ans = f.findMissingOPS(arr);
-        System.out.println(ans);
+        // int ans = f.findMissingOPS(arr);
+        // System.out.println(ans);
+
+
+
+        int[] arr = {-1, 1, 1 };
+        int k = 1;
+        int len = f.longestSubArraySum(arr, k);
+        System.out.println(len);
 
     }
 }
