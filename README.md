@@ -35,6 +35,7 @@
 | [0014-longest-common-prefix](https://github.com/Shivani2965/DSA-Practise/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Shivani2965/DSA-Practise/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Shivani2965/DSA-Practise/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Math
@@ -67,4 +68,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shivani2965/DSA-Practise/tree/master/0014-longest-common-prefix) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
