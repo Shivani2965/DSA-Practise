@@ -40,16 +40,19 @@
 | [0027-remove-element](https://github.com/Shivani2965/DSA-Practise/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Math
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0202-happy-number) |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Counting
 |  |
 | ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Number Theory
 |  |
@@ -79,4 +82,24 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
+## Greedy
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+## Minimax
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+## Game Theory
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+## Nim Game
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 <!---LeetCode Topics End-->
