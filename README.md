@@ -40,6 +40,7 @@
 | [0027-remove-element](https://github.com/Shivani2965/DSA-Practise/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1480-running-sum-of-1d-array) |
 | [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -71,6 +72,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Shivani2965/DSA-Practise/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 ## Trie
 |  |
 | ------- |
@@ -111,4 +113,12 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1480-running-sum-of-1d-array) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
