@@ -18,6 +18,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0202-happy-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -42,6 +43,7 @@
 | [0035-search-insert-position](https://github.com/Shivani2965/DSA-Practise/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1480-running-sum-of-1d-array) |
@@ -52,6 +54,7 @@
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Counting
@@ -75,6 +78,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Shivani2965/DSA-Practise/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 ## Trie
@@ -135,4 +139,9 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Shivani2965/DSA-Practise/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
