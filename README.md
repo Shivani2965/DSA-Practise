@@ -28,6 +28,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shivani2965/DSA-Practise/tree/master/0014-longest-common-prefix) |
 | [0171-excel-sheet-column-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0171-excel-sheet-column-number) |
+| [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sliding Window
 |  |
@@ -81,6 +82,7 @@
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
 ## Trie
 |  |
 | ------- |
@@ -131,6 +133,7 @@
 | ------- |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
 ## Quicksort
 |  |
 | ------- |
