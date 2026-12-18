@@ -19,6 +19,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0202-happy-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -47,6 +48,7 @@
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [0643-maximum-average-subarray-i](https://github.com/Shivani2965/DSA-Practise/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1480-running-sum-of-1d-array) |
@@ -82,6 +84,7 @@
 | [0015-3sum](https://github.com/Shivani2965/DSA-Practise/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
@@ -149,4 +152,5 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
