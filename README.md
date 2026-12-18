@@ -34,6 +34,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/Shivani2965/DSA-Practise/tree/master/0643-maximum-average-subarray-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Array
 |  |
@@ -45,6 +46,7 @@
 | [0053-maximum-subarray](https://github.com/Shivani2965/DSA-Practise/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
+| [0643-maximum-average-subarray-i](https://github.com/Shivani2965/DSA-Practise/tree/master/0643-maximum-average-subarray-i) |
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1480-running-sum-of-1d-array) |
