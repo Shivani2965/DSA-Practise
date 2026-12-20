@@ -29,6 +29,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shivani2965/DSA-Practise/tree/master/0014-longest-common-prefix) |
 | [0171-excel-sheet-column-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0171-excel-sheet-column-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shivani2965/DSA-Practise/tree/master/0345-reverse-vowels-of-a-string) |
 | [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sliding Window
@@ -79,6 +80,7 @@
 | [0027-remove-element](https://github.com/Shivani2965/DSA-Practise/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/Shivani2965/DSA-Practise/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0202-happy-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shivani2965/DSA-Practise/tree/master/0345-reverse-vowels-of-a-string) |
 ## Sorting
 |  |
 | ------- |
