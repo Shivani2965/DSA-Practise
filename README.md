@@ -22,6 +22,7 @@
 | [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## String
 |  |
@@ -32,6 +33,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Shivani2965/DSA-Practise/tree/master/0345-reverse-vowels-of-a-string) |
 | [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Shivani2965/DSA-Practise/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -68,6 +70,7 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shivani2965/DSA-Practise/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Number Theory
 |  |
@@ -91,6 +94,7 @@
 | [1051-height-checker](https://github.com/Shivani2965/DSA-Practise/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Shivani2965/DSA-Practise/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/Shivani2965/DSA-Practise/tree/master/1859-sorting-the-sentence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
 | ------- |
@@ -107,6 +111,7 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/Shivani2965/DSA-Practise/tree/master/2029-stone-game-ix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivani2965/DSA-Practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Minimax
 |  |
 | ------- |
