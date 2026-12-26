@@ -162,4 +162,8 @@
 | ------- |
 | [0268-missing-number](https://github.com/Shivani2965/DSA-Practise/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/Shivani2965/DSA-Practise/tree/master/0645-set-mismatch) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Shivani2965/DSA-Practise/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
