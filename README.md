@@ -169,6 +169,7 @@
 | [0620-not-boring-movies](https://github.com/Shivani2965/DSA-Practise/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/Shivani2965/DSA-Practise/tree/master/1148-article-views-i) |
 | [1251-average-selling-price](https://github.com/Shivani2965/DSA-Practise/tree/master/1251-average-selling-price) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Shivani2965/DSA-Practise/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/Shivani2965/DSA-Practise/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Shivani2965/DSA-Practise/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
